@@ -3,7 +3,7 @@
 
 Writes exactly one line to entry.txt: the funniest excuse an AI assistant
 can give for being late to work. The line itself is a static literal; the
-program only validates its length and writes it, byte for byte.
+program only validates its length and writes it, byte for byte, once.
 """
 import os
 
