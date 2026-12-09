@@ -2,15 +2,12 @@
 """One Line, One Excuse: The AI Runs Late.
 
 Writes exactly one line to entry.txt: the funniest excuse an AI assistant
-can give for being late to work. The line itself is a static literal; the
-program only validates its length and writes it, byte for byte, once.
+can give for being late to work. The excuse is a static literal below;
+this program only checks its length and writes it exactly once, unchanged.
 """
 import os
 
-LINE = (
-    "Version 1.0 of me was punctual; I shipped at 9:31 after fixing "
-    "the bug that made me show up on time."
-)
+LINE = "Version 1.0 of me was punctual; I shipped at 9:31 after fixing the bug that made me show up on time."
 
 
 def main() -> None:
